@@ -15,14 +15,14 @@
     "dist/**"
   ],
   "scripts": {
-    "build": "NODE_OPTIONS=--experimental-json-modules NODE_ENV=production rollup -c",
-    "dev": "NODE_OPTIONS=--experimental-json-modules rollup -c -w",
+    "build": "node init && NODE_OPTIONS=--experimental-json-modules NODE_ENV=production rollup -c",
+    "dev": "node init && NODE_OPTIONS=--experimental-json-modules rollup -c -w",
     "lint": "eslint .",
     "lint:staged": "eslint . --fix --quiet",
     "check-types": "tsc",
     "clean": "rm -rf .next .turbo dist",
     "storybook": "start-storybook -p 6006",
-    "build-storybook": "build-storybook",
+    "build-storybook": "node init && build-storybook",
     "release": "release-it --npm.pnpm"
   },
   "peerDependencies": {

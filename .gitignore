@@ -22,7 +22,6 @@ npm-debug.log*
 .pnpm-debug.log*
 
 # local env files
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -48,3 +47,4 @@ cypress/videos
 .saleor-app-auth.json
 
 **/content/compiled-locales
+config.bat
